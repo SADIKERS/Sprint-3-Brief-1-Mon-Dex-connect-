@@ -79,7 +79,8 @@ searchForm.addEventListener("submit", async function (event) {
 clearSearchButton.addEventListener("click", function () {
 
   searchInput.value = "";
-
+  message.textContent = "";
+  
   currentCards = allCards;
   selectedAttribute = "Tous";
 
